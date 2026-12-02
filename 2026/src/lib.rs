@@ -1,4 +1,5 @@
-use std::{env, fs, io, path::PathBuf};
+use std::path::PathBuf;
+use std::{env, fs, io};
 
 pub fn input(day: u8) -> io::Result<String> {
     let day_dir = PathBuf::from(env!("CARGO_MANIFEST_DIR")).join(format!("{day:02}"));
