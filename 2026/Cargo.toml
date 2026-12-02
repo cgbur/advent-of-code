@@ -3,7 +3,6 @@ name = "aoc2026"
 version = "0.1.0"
 edition = "2024"
 publish = false
-default-run = "day01"
 
 [dependencies]
 # hashbrown = "0.17.2"
